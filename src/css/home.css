@@ -1,0 +1,29 @@
+#main-hero {
+    position: relative;
+    width: 100%;
+}
+
+#main-hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#main-hero #hero-text {
+    position: absolute;
+    top: 2%;
+    right: 20%;
+    line-height: 1;
+}
+
+#hero-text h1 {
+    color: rgb(59, 43, 33);
+    font-size: 6rem;
+    margin-bottom: 0;
+}
+
+#hero-text p {
+    color: rgb(59, 43, 33);
+    font-size: 18px;
+    margin-top: 0;
+}
