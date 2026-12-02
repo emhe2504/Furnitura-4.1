@@ -9,7 +9,7 @@
     display: block;
 }
 
-#main-hero #hero-text {
+#hero-text {
     position: absolute;
     top: 2%;
     right: 20%;
@@ -26,4 +26,39 @@
     color: rgb(59, 43, 33);
     font-size: 18px;
     margin-top: 0;
+}
+
+#main-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 5% 3%;
+    box-sizing: border-box;
+}
+
+#home-article {
+    width: 50%;
+    padding: 0 5%;
+    box-sizing: border-box;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+#home-article h3 {
+    margin-top: 30px;
+}
+
+#main-text picture {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main-text picture img {
+    max-height: 650px;
+    max-width: 100%;
+    width: auto;
+    height: auto;
 }
