@@ -4,11 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Furnitura</title>
+  <title>Produkter | Furnitura</title>
 
   <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/src/css/products.css">
+  <link rel="stylesheet" href="/src/css/main.css">
   <link rel="stylesheet" href="/src/css/header.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/footer.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
@@ -16,6 +20,278 @@
   <div id="header"></div>
 
   <main class="container">
+
+    <div id="product-starttext" class="roboto">
+      <h1>Vårt sortiment</h1>
+
+      <nav class="category-nav" aria-label="Produktkategorier">
+        <ul>
+          <li><a href="#sofa-section">Soffor och fåtöljer</a></li>
+          <li><a href="#dining-section">Matgrupper</a></li>
+          <li><a href="#sofaTable-section">Soffbord</a></li>
+          <li><a href="#carpet-section">Mattor</a></li>
+          <li><a href="#lamp-section">Lampor</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <section id="sofa-section">
+      <h2 class="roboto">Soffor och fåtöljer</h2>
+
+      <div class="sofa-grid">
+
+        <article id="sofa-one" class="roboto">
+          <picture>
+            <source srcset="/images/brownSofa.webp" type="image/webp">
+            <img src="/images/brownSofa.jpg" alt="Brun tvåsitssoffa i sammet">
+          </picture>
+
+          <h3>Soffa Marie</h3>
+          <p>Brun soffa i sammet</p>
+        </article>
+
+        <article id="sofa-two" class="roboto">
+          <picture>
+            <source srcset="/images/beigeSofa.webp" type="image/webp">
+            <img src="/images/beigeSofa.jpg" alt="Beige tresitssoffa med svarta fötter">
+          </picture>
+
+          <h3>Soffa Charlie</h3>
+          <p>Beige soffa med svarta fötter</p>
+        </article>
+
+        <article id="sofa-three" class="roboto">
+          <picture>
+            <source srcset="/images/whiteSofa.webp" type="image/webp">
+            <img src="/images/whiteSofa.jpg" alt="Vit tvåsitssoffa med ekfärgade fötter">
+          </picture>
+
+          <h3>Soffa Belle</h3>
+          <p>Vit soffa med ekfärgade fötter</p>
+        </article>
+
+      </div>
+
+      <div class="armchair-grid">
+
+        <article id="sofa-four" class="roboto">
+          <picture>
+            <source srcset="/images/beigeSofa2.webp" type="image/webp">
+            <img src="/images/beigeSofa2.jpg" alt="Beige fåtölj med fötter i mörk ek">
+          </picture>
+
+          <h3>Fåtölj Kalle</h3>
+          <p>Beige fåtölj med fötter i mörk ek</p>
+        </article>
+
+        <article id="sofa-five" class="roboto">
+          <picture>
+            <source srcset="/images/whiteSofa2.webp" type="image/webp">
+            <img src="/images/whiteSofa2.jpg" alt="Vit fåtölj med ekfärgade fötter">
+          </picture>
+
+          <h3>Fåtölj Milla</h3>
+          <p>Vit fåtölj med ekfärgade fötter</p>
+        </article>
+
+        <article id="sofa-six" class="roboto">
+          <picture>
+            <source srcset="/images/whiteSofa3.webp" type="image/webp">
+            <img src="/images/whiteSofa3.jpg" alt="Snurrbar vit fåtölj">
+          </picture>
+
+          <h3>Fåtölj Bengt</h3>
+          <p>Snurrbar vit fåtölj</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="dining-section">
+      <h2 class="roboto">Matgrupper</h2>
+
+      <div class="dining-grid">
+
+        <article id="diningGroup-one" class="roboto">
+          <picture>
+            <source srcset="/images/diningGroup.webp" type="image/webp">
+            <img src="/images/diningGroup.jpg" alt="Matgrupp i mörk ek med fyra stolar">
+          </picture>
+
+          <h3>Matgrupp Conny</h3>
+          <p>Matgrupp i mörk ek med fyra stolar</p>
+        </article>
+
+        <article id="diningGroup-two" class="roboto">
+          <picture>
+            <source srcset="/images/diningGroup1.webp" type="image/webp">
+            <img src="/images/diningGroup1.jpg" alt="Matgrupp i ek med runt bord och fyra stolar">
+          </picture>
+
+          <h3>Matgrupp Josefin</h3>
+          <p>Ekfärgad matgrupp med fyra stolar</p>
+        </article>
+
+        <article id="diningGroup-three" class="roboto">
+          <picture>
+            <source srcset="/images/diningGroup2.webp" type="image/webp">
+            <img src="/images/diningGroup2.jpg" alt="Vit matgrupp där fyra stolar har vit sits och ben i ek">
+          </picture>
+
+          <h3>Matgrupp Lola</h3>
+          <p>Vit matgrupp med fyra stolar</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="sofaTable-section">
+      <h2 class="roboto">Soffbord</h2>
+
+      <div class="sofaTable-grid">
+
+        <article id="sofaTable-one" class="roboto">
+          <picture>
+            <source srcset="/images/sofaTable.webp" type="image/webp">
+            <img src="/images/sofaTable.jpg" alt="Runt soffbord i mörk ek">
+          </picture>
+
+          <h3>Soffbord Benny</h3>
+          <p>Runt soffbord i mörk ek</p>
+        </article>
+
+        <article id="sofaTable-two" class="roboto">
+          <picture>
+            <source srcset="/images/sofaTable1.webp" type="image/webp">
+            <img src="/images/sofaTable1.jpg" alt="Runt soffbord i glas">
+          </picture>
+
+          <h3>Soffbord Klara</h3>
+          <p>Runt soffbord i glas</p>
+        </article>
+
+        <article id="sofaTable-three" class="roboto">
+          <picture>
+            <source srcset="/images/sofaTable2.webp" type="image/webp">
+            <img src="/images/sofaTable2.jpg" alt="Rektangulärt soffbord i ek">
+          </picture>
+
+          <h3>Soffbord Lilja</h3>
+          <p>Rektangulärt soffbord i ek</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="carpet-section">
+      <h2 class="roboto">Mattor</h2>
+
+      <div class="carpet-grid">
+
+        <article id="carpet-one" class="roboto">
+          <picture>
+            <source srcset="/images/carpet.webp" type="image/webp">
+            <img src="/images/carpet.jpg" alt="Vit matta med fransar">
+          </picture>
+
+          <h3>Matta Lilo</h3>
+          <p>Vit matta med fransar</p>
+        </article>
+
+        <article id="carpet-two" class="roboto">
+          <picture>
+            <source srcset="/images/carpet1.webp" type="image/webp">
+            <img src="/images/carpet1.jpg" alt="Brun matta med fransar">
+          </picture>
+
+          <h3>Matta Torgny</h3>
+          <p>Brun matta med fransar</p>
+        </article>
+
+        <article id="carpet-three" class="roboto">
+          <picture>
+            <source srcset="/images/carpet2.webp" type="image/webp">
+            <img src="/images/carpet2.jpg" alt="Brun matta i polyester">
+          </picture>
+
+          <h3>Matta Elisabeth</h3>
+          <p>Brun matta i mjukt material</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="lamp-section">
+      <h2 class="roboto">Lampor</h2>
+
+      <div class="roofLamp-grid">
+
+        <article id="lamp-one" class="roboto">
+          <picture>
+            <source srcset="/images/roofLamp.webp" type="image/webp">
+            <img src="/images/roofLamp.jpg" alt="Modern taklampa i mörk ek">
+          </picture>
+
+          <h3>Taklampa Blaire</h3>
+          <p>Modern taklampa i mörk ek</p>
+        </article>
+
+        <article id="lamp-two" class="roboto">
+          <picture>
+            <source srcset="/images/roofLamp1.webp" type="image/webp">
+            <img src="/images/roofLamp1.jpg" alt="Modern taklampa i guld med flera glödlampor">
+          </picture>
+
+          <h3>Taklampa Gunnar</h3>
+          <p>Modern taklampa i guld</p>
+        </article>
+
+        <article id="lamp-three" class="roboto">
+          <picture>
+            <source srcset="/images/roofLamp2.webp" type="image/webp">
+            <img src="/images/roofLamp2.jpg" alt="Modern taklampa lik en blomma i rotting">
+          </picture>
+
+          <h3>Taklampa Celiné</h3>
+          <p>Modern taklampa i rotting</p>
+        </article>
+
+      </div>
+
+      <div class="tableLamp-grid">
+
+        <article id="lamp-four" class="roboto">
+          <picture>
+            <source srcset="/images/tableLamp.webp" type="image/webp">
+            <img src="/images/tableLamp.jpg" alt="Bordslampa med guldfot och vit skärm">
+          </picture>
+
+          <h3>Bordslampa Nina</h3>
+          <p>Bordslampa i guld och vit</p>
+        </article>
+
+        <article id="lamp-five" class="roboto">
+          <picture>
+            <source srcset="/images/tableLamp1.webp" type="image/webp">
+            <img src="/images/tableLamp1.jpg" alt="Bordslampa med marmorfot samt detaljer i guld och svart">
+          </picture>
+
+          <h3>Bordslampa Linnea</h3>
+          <p>Bordslampa i marmor, guld och svart</p>
+        </article>
+
+        <article id="lamp-six" class="roboto">
+          <picture>
+            <source srcset="/images/tableLamp2.webp" type="image/webp">
+            <img src="/images/tableLamp2.jpg" alt="Bordslampa i svart med skärm i två färger">
+          </picture>
+
+          <h3>Bordslampa Melina</h3>
+          <p>Bordslampa i svart med modern skärm</p>
+        </article>
+
+      </div>
+    </section>
 
   </main>
 
