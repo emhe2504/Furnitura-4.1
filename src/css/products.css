@@ -1,5 +1,5 @@
 h1,
-h2 {
+main h2 {
     text-align: center;
     color: rgb(59, 43, 33);
 }
@@ -12,9 +12,9 @@ h2 {
 #product-starttext {
     position: sticky;
     top: 0;
-    background-color: #F3E4C9;;
     margin: 0;
     padding: 15px 0 2px 0;
+    background-color: #c2a490;
 }
 
 .category-nav {
@@ -34,7 +34,7 @@ h2 {
 .category-nav a {
     display: block;
     padding: 12px 22px;
-    background-color: #969b7a;
+    background-color: rgb(59, 43, 33);
     color: #FFFFFF;
     text-decoration: none;
     text-align: center;
