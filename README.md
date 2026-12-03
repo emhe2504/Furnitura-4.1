@@ -11,5 +11,6 @@ Webbplatsen som har skapats är en webbutik för ett företag som säljer möble
 även kontaktformulär.
 - ai.html - Presenterar hur AI använts i uppgiften.
 
+header.html och footer.html är komponenter som inkluderas på samtliga sidor ovan. 
 
 Länk till webbplatsen: 
