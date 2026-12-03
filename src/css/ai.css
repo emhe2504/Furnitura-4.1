@@ -23,3 +23,58 @@ article {
     line-height: 1.5;
     padding: 2%;
 }
+
+@media screen and (max-width: 1250px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #ai-starttext p,
+    article {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    article {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main h2 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    #ai-starttext p {
+        font-size: 13px;
+    }
+
+    main h2 {
+        font-size: 18px;
+    }
+
+    article {
+        width: 85%;
+        font-size: 12px;
+        margin: 10% auto;
+    }
+}

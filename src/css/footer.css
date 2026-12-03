@@ -56,3 +56,27 @@
     text-align: center;
     font-size: 12px;
 }
+
+@media screen and (max-width: 700px) {
+
+    .footer-brand h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .footer-brand h2 {
+        font-size: 20px;
+    }
+
+    .footer-brand p {
+        font-size: 12px;
+    }
+
+    .footer-nav a {
+        font-size: 12px;
+    }
+
+}

@@ -122,3 +122,118 @@ form {
 #contact-section button:hover {
     background-color: #7F8565;
 }
+
+@media screen and (max-width: 1250px) {
+
+    article {
+        width: 75%;
+    }
+
+    #contact-section {
+        width: 80%;
+    }
+
+    #contact-section h2 {
+        margin-bottom: 2em;
+    }
+}
+
+@media screen and (max-width: 900px) {
+
+    article {
+        width: 80%;
+    }
+
+    #aboutPic-div img {
+        width: auto;
+        height: 300px;
+    }
+
+    article p,
+    #contact-section p {
+        width: 80%;
+        font-size: 14px;
+    }
+
+    #contact-section ul,
+    #about-p {
+        font-size: 14px;
+    }
+
+    form {
+        font-size: 14px;
+    }
+
+    #contact-section button {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main h2 {
+        font-size: 22px;
+    }
+
+    main h3 {
+        font-size: 18px;
+    }
+
+    #aboutPic-div {
+        display: flex;
+        flex-direction: column;
+        margin: 5% auto;
+    }
+
+    #aboutPic-div img {
+        justify-self: center;
+        height: 250px;
+    }
+
+    #contact-section {
+        width: 85%;
+        padding: 20px;
+    }
+
+    article p,
+    #contact-section p {
+        width: 90%;
+        font-size: 12px;
+    }
+
+    #contact-section ul {
+        font-size: 12px;
+    }
+
+    form {
+        font-size: 12px;
+    }
+
+    #contact-section input,
+    #contact-section select,
+    #contact-section textarea {
+        font-size: 12px;
+    }
+
+    #contact-section button {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    #about-p {
+        font-size: 13px;
+    }
+}

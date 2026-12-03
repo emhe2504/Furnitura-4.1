@@ -128,3 +128,135 @@ h2 {
 .tableLamp-grid p {
     margin-top: 0;
 }
+
+@media screen and (max-width: 1250px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .category-nav a {
+        font-size: 14px;
+    }
+
+    .sofa-grid,
+    .armchair-grid,
+    .dining-grid,
+    .sofaTable-grid,
+    .carpet-grid,
+    .roofLamp-grid,
+    .tableLamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sofa-grid article,
+    .armchair-grid article,
+    .dining-grid article,
+    .sofaTable-grid article,
+    .carpet-grid article,
+    .roofLamp-grid article,
+    .tableLamp-grid article {
+        width: 80%;
+        justify-self: center;
+    }
+
+    .sofa-grid img,
+    .armchair-grid img,
+    .dining-grid img,
+    .sofaTable-grid img,
+    .carpet-grid img {
+        max-width: 100%;
+        width: 200px;
+    }
+
+    .roofLamp-grid img,
+    .tableLamp-grid img {
+        max-width: 100%;
+        width: 120px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .sofa-grid,
+    .armchair-grid,
+    .dining-grid,
+    .sofaTable-grid,
+    .carpet-grid,
+    .roofLamp-grid,
+    .tableLamp-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sofa-grid article,
+    .armchair-grid article,
+    .dining-grid article,
+    .sofaTable-grid article,
+    .carpet-grid article,
+    .roofLamp-grid article,
+    .tableLamp-grid article {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .category-nav {
+        margin: 20px 0 10px;
+    }
+
+    .category-nav ul {
+        gap: 8px;
+    }
+
+    .category-nav a {
+        font-size: 14px;
+        padding: 10px;
+        color: rgb(59, 43, 33);
+        background-color: #c2a490;
+        border-radius: 0
+    }
+
+    .category-nav a:hover {
+        background-color: #c2a490;
+        text-decoration: underline;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    main h2 {
+        font-size: 20px;
+    }
+
+    .category-nav ul {
+        gap: 5px;
+    }
+
+    .category-nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .sofa-grid article,
+    .armchair-grid article,
+    .dining-grid article,
+    .sofaTable-grid article,
+    .carpet-grid article,
+    .roofLamp-grid article,
+    .tableLamp-grid article {
+        width: 85%;
+    }
+}
