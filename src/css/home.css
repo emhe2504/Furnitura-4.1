@@ -11,21 +11,24 @@
 
 #hero-text {
     position: absolute;
-    top: 2%;
-    right: 20%;
+    top: 5%;
+    right: 14%;
     line-height: 1;
+    background-color: rgba(114, 84, 65, 0.4);
+    border-radius: 20px;
+    padding: 3%;
 }
 
 #hero-text h1 {
-    color: rgb(59, 43, 33);
-    font-size: 6rem;
-    margin-bottom: 0;
+    color: white;
+    font-size: 86px;
+    margin: 0;
 }
 
 #hero-text p {
-    color: rgb(59, 43, 33);
+    color: white;
     font-size: 18px;
-    margin-top: 0;
+    margin: 0;
 }
 
 #main-text {

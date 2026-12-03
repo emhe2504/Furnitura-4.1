@@ -4,11 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Furnitura</title>
+  <title>Furnitura | Om oss</title>
 
   <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/src/css/about.css">
+  <link rel="stylesheet" href="/src/css/main.css">
   <link rel="stylesheet" href="/src/css/header.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/footer.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
@@ -16,6 +20,93 @@
   <div id="header"></div>
 
   <main class="container">
+
+    <div id="about-starttext" class="roboto">
+      <h1>Om oss</h1>
+      <p id="about-p">Vår grundtanke och välkommen till Furnitura familjen</p>
+    </div>
+
+    <article id="about-people" class="roboto">
+      <h2>Furnitura familjen</h2>
+      <p>När vi grundades 2015 var vi endast en familj på 4 som älskade möbelsnickeri.
+        Sedan dess har vår familj vuxit och nu är vi ett team på nästan 20 personer.
+        Passionen för möbelsnickeri och hållbarhet har dock aldrig förändrats.
+      </p>
+      <p>Att se vår vision om hållbara möbler växa till liv och hur vår försäljning
+        växt över tid är en stor glädje. Vi är så glada att du besöker oss och vi hoppas
+        att du ska hitta en inredningsdetalj som passar just ditt hem!
+      </p>
+
+      <div id="aboutPic-div">
+        <picture>
+          <source srcset="/images/joinery.webp" type="image/webp">
+          <img src="/images/joinery.jpg" alt="">
+        </picture>
+
+        <picture>
+          <source srcset="/images/joinery1.webp" type="image/webp">
+          <img src="/images/joinery1.jpg" alt="">
+        </picture>
+      </div>
+    </article>
+
+    <article id="about-company" class="roboto">
+      <h2>Företagets idé</h2>
+      <p>Vi tror på att tillsammans arbeta mot en hållbar framtid.
+        Vår önskan är att skapa möbler som håller hela livet och som
+        passar in i tiden även och trender svänger.
+      </p>
+      <p>För varje möbel vi säljer tillverkar vi en ny likadan för att garantera
+        att vi inte producerar mer möbler än vad som behövs. Detta är vår
+        lösning på att minska dagens massproduktion. Innan nya produkter tas
+        in i sortiment säljer vi slut på de produkter som ska ut ur sortiment.
+        Det är även då vi passar på att ha reducerade priser på hemsidan.
+      </p>
+      <p>För varje vara du köper hos oss skänker vi även 50 kronor till
+        en välgörenhetsorganisation. Vi tror på att ge tillbaka som tack för att
+        ni fortsätter handla hos oss.
+      </p>
+    </article>
+
+    <section id="contact-section" class="roboto">
+      <h2>&#128222; Kontakta oss</h2>
+      <p>Du kan antingen ringa oss på nummer: 08-542 081 95.</p>
+      <p>Tider:</p>
+      <ul>
+        <li>Mån-fre 12.00-16.00</li>
+        <li>Sön 13.00-14.00</li>
+      </ul>
+
+      <p id="contact-p">Annars kan du använda kontaktformuläret nedan:</p>
+      <form>
+        <label for="Fname">Förnamn: </label>
+        <input type="text" id="Fname" placeholder="Ex. Nicklas">
+
+        <label for="Lname">Efternamn: </label>
+        <input type="text" id="Lname" placeholder="Ex. Karlsson">
+
+        <label for="mail">E-postadress: </label>
+        <input type="email" id="mail" placeholder="Ex. furnitura@mail.se">
+
+        <label for="number">Telefonnummer: </label>
+        <input type="tel" id="number" placeholder="Ex. 0702465407">
+
+        <label for="reason">Anledning till kontakt: </label>
+        <select id="reason">
+          <option value="--">--Välj ett alternativ--</option>
+          <option value="question">Fråga</option>
+          <option value="return">Retur/reklamation</option>
+          <option value="message">Lämna meddelande</option>
+          <option value="work">Jobbrelaterad fråga</option>
+          <option value="other">Annat</option>
+        </select>
+
+        <label for="textInput">Ditt meddelande: </label>
+        <textarea id="textInput" placeholder="Skriv något.."></textarea>
+
+        <button type="submit">Skicka meddelande</button>
+      </form>
+    </section>
 
   </main>
 
