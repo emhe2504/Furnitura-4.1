@@ -150,6 +150,7 @@ form {
     }
 
     article p,
+    article ul,
     #contact-section p {
         width: 80%;
         font-size: 14px;
@@ -207,6 +208,7 @@ form {
     }
 
     article p,
+    article ul,
     #contact-section p {
         width: 90%;
         font-size: 12px;
