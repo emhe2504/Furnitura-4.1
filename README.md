@@ -13,4 +13,5 @@ Webbplatsen som har skapats är en webbutik för ett företag som säljer möble
 
 header.html och footer.html är komponenter som inkluderas på samtliga sidor ovan. 
 
-Länk till webbplatsen: 
+Länk till webbplatsen: https://furnitura-4-1.onrender.com
+
